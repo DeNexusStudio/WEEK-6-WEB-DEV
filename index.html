@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 6 Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Week 6 My Interactive Web Page</h1>
+    <nav>
+      <a href="#form-section">Form</a>
+      <a href="#features">Features</a>
+    </nav>
+  </header>
+
+  <!-- FORM SECTION -->
+  <section id="form-section">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username">
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="email">
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section id="features">
+    <h2>Interactive Features</h2>
+
+    <!-- Feature 1: Color Changer -->
+    <div class="feature">
+      <p>Click the button to change the background color:</p>
+      <button id="colorBtn">Change Color</button>
+    </div>
+
+    <!-- Feature 2: Counter -->
+    <div class="feature">
+      <p>Counter: <span id="counter">0</span></p>
+      <button id="increaseBtn">Increase</button>
+      <button id="decreaseBtn">Decrease</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
